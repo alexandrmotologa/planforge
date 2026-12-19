@@ -79,7 +79,7 @@ PlanForge provides a self-hosted, offline toolchain in a single Go binary with a
 ## 4. Repository structure
 
 ```
-B:\workgit\planforge\
+planforge/
 ├── cmd\
 │   └── planforge\
 │       └── main.go                 # Entrypoint: serve, analyze, export, anonymize
